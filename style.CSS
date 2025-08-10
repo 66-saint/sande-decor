@@ -1,0 +1,58 @@
+body {
+background-color:white;
+font-family: sans-serif;
+text-align: center;
+color:black;
+}
+
+header {
+background-color:BROWN;
+    color: BLUE;
+    tert-align:center;
+    padding: 30px 20px;
+}
+
+
+h1{
+    margin:50;
+    font-size:2.5em;
+}
+
+main{
+    padding: 20px;
+}
+
+.gallery {
+    margin-bottom:40px;
+    text-align:center;
+}
+
+.gallery h2 {
+    color:RED;
+    margin-bottom:40px;
+}
+
+.image-row{
+    display:flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.image-row img [
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+    border:2px solid #ccc;
+]
+
+.image-row img:hover {
+    transform: scale(1.5);
+}
+footer {
+    background-color: RED;
+    color:BLUE;
+    text-align:center;
+    padding: 20px;
+    margin-top:30px;
+}
